@@ -17,14 +17,12 @@
 &mt {
     flavor = "tap-preferred";
     bindings = <&moff_tap>, <&moff_tap>;
-
     tapping-term-ms = <180>;
 };
 
 &lt {
     flavor = "balanced";
     bindings = <&mo>, <&moff_tap>;
-
     tapping-term-ms = <180>;
 };
 
