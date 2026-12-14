@@ -17,13 +17,13 @@
 &mt {
     flavor = "tap-preferred";
     bindings = <&moff_tap>, <&moff_tap>;
-    tapping-term-ms = <180>;
+    tapping-term-ms = <170>;
 };
 
 &lt {
     flavor = "balanced";
     bindings = <&mo>, <&moff_tap>;
-    tapping-term-ms = <180>;
+    tapping-term-ms = <170>;
 };
 
 &sl {
@@ -1135,7 +1135,7 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-while-undecided;
         };
@@ -1147,7 +1147,7 @@
 
             #binding-cells = <2>;
             flavor = "balanced";
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             hold-while-undecided;
         };
 
@@ -1157,7 +1157,7 @@
             bindings = <&mo>, <&ru_cw_off>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1167,7 +1167,7 @@
             bindings = <&mo>, <&en_cw_off>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1199,7 +1199,7 @@
             bindings = <&ml>, <&moff_kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-trigger-key-positions = <51 55>;
         };
@@ -1217,7 +1217,7 @@
             bindings = <&ml>, <&moff_tap>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
         };
 
@@ -1274,7 +1274,7 @@
             bindings = <&moff_tap>, <&morph_ru_dot>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
         };
 
@@ -1284,7 +1284,7 @@
             bindings = <&moff_tap>, <&morph_ru_com>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
         };
 
@@ -1294,7 +1294,7 @@
             bindings = <&moff_tap>, <&morph_en_com>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1304,7 +1304,7 @@
             bindings = <&moff_tap>, <&morph_en_dot>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1335,7 +1335,7 @@
             bindings = <&mo>, <&space_morph>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1345,7 +1345,7 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "hold-preferred";
         };
 
@@ -1355,7 +1355,7 @@
             bindings = <&moff_kp>, <&moff_kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-trigger-key-positions = <18 30 42 43 44 45 54 31 19 20 32 21 33 34 22 46 35 53>;
         };
@@ -1366,7 +1366,7 @@
             bindings = <&kp>, <&moff_tap>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1376,7 +1376,7 @@
             bindings = <&vm_lang_en>, <&vm_lang_en>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
         };
 
@@ -1386,7 +1386,7 @@
             bindings = <&vm_lang_ru>, <&vm_lang_ru>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
         };
 
@@ -1396,7 +1396,7 @@
             bindings = <&mo>, <&mouse_back>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1514,7 +1514,7 @@
             bindings = <&mo>, <&ms_set>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1544,7 +1544,7 @@
             bindings = <&mo>, <&space_morph>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-while-undecided;
         };
@@ -1564,7 +1564,7 @@
             bindings = <&zeros_macro>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
         };
 
@@ -1575,7 +1575,7 @@
 
             #binding-cells = <2>;
             flavor = "balanced";
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
         };
 
         soft: soft {
@@ -1584,7 +1584,7 @@
             bindings = <&soft_sign>, <&soft_sign>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
         };
 
@@ -1594,7 +1594,7 @@
             bindings = <&caps_soft_sign>, <&caps_soft_sign>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
         };
 
@@ -1614,7 +1614,7 @@
             bindings = <&ml>, <&moff_tap>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-trigger-key-positions = <40 6 7 8 9 10 11>;
         };
@@ -1625,7 +1625,7 @@
             bindings = <&ml>, <&moff_kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-trigger-key-positions = <1 2 0 3 4 5>;
         };
@@ -1636,7 +1636,7 @@
             bindings = <&mo>, <&moff_tap>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
         };
 
@@ -1646,7 +1646,7 @@
             bindings = <&ml>, <&moff_tap>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-trigger-key-positions = <19 20 43 44 28 16 39 40 27 15 17 29 41 55>;
         };
@@ -1657,7 +1657,7 @@
             bindings = <&ml>, <&moff_tap>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-trigger-key-positions = <18 19 20 21 22 30 31 32 33 34 42 43 44 45 46 54 26 25 15 14 13 51 27 55>;
         };
@@ -1668,7 +1668,7 @@
             bindings = <&ml>, <&moff_tap>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "balanced";
             hold-while-undecided;
             hold-trigger-key-positions = <25 26 27 28 15 14 13 31 18 19 21 22 30 31 32 33 34 42 43 44 45 46 20 51 54 55>;
@@ -1680,7 +1680,7 @@
             bindings = <&mo>, <&moff_tap>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <170>;
             flavor = "tap-preferred";
             hold-while-undecided;
         };
