@@ -1705,6 +1705,17 @@
             tapping-term-ms = <150>;
             flavor = "tap-preferred";
         };
+
+        mkplt: mkplt {
+            compatible = "zmk,behavior-hold-tap";
+            label = "MKPLT";
+            bindings = <&mo>, <&mkp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <170>;
+            flavor = "tap-preferred";
+            hold-while-undecided;
+        };
     };
 
     zip_auto_mouse: zip_auto_mouse {
@@ -1765,11 +1776,11 @@
 
         AutoMouse {
             bindings = <
-&trans  &trans            &trans            &trans              &trans         &trans                            &trans     &trans  &trans    &trans     &trans  &trans
-&trans  &trans            &trans            &trans              &trans         &trans                            &trans     &trans  &trans    &trans     &trans  &trans
-&trans  &hrms LEFT_GUI C  &hrms LEFT_ALT I  &hrms LEFT_SHIFT E  &hrms LCTRL O  &trans                            &mlt 24 L  &trans  &trans    &trans     &trans  &trans
-&trans  &trans            &trans            &trans              &trans         &trans                            &mlt 24 B  &trans  &trans    &trans     &trans  &trans
-                          &trans            &trans              &trans         &ms_space 10 0  &trans    &trans  &trans     &trans  &mkp MB2  &mkp MCLK
+&trans  &trans            &trans            &trans              &trans         &trans                            &trans         &trans  &trans    &trans     &trans  &trans
+&trans  &trans            &trans            &trans              &trans         &trans                            &trans         &trans  &trans    &trans     &trans  &trans
+&trans  &hrms LEFT_GUI C  &hrms LEFT_ALT I  &hrms LEFT_SHIFT E  &hrms LCTRL O  &trans                            &mlt 24 L      &trans  &trans    &trans     &trans  &trans
+&trans  &trans            &trans            &trans              &trans         &trans                            &mkplt 24 MB2  &trans  &trans    &trans     &trans  &trans
+                          &trans            &trans              &trans         &ms_space 10 0  &trans    &trans  &trans         &trans  &mkp MB3  &mkp MCLK
                                                                                                &trans    &trans
             >;
         };
